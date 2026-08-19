@@ -4,7 +4,8 @@
   "name": "Omarchy Menu (power glyph)",
   "version": "1.0.0",
   "author": "shokupan",
-  "description": "The Omarchy Menu button wearing a power glyph instead of the logo; left opens the menu, right opens a terminal. Kept identity deviation (user's word, 2026-08-15, ADR-0029)",
+  "license": "MIT",
+  "description": "The Omarchy Menu button wearing a power glyph instead of the Omarchy logo. Left click opens the menu, right click opens a terminal.",
   "kinds": [
     "bar-widget"
   ],
